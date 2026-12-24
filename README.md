@@ -1,6 +1,6 @@
 # Hi, I'm Venkat Chinta
 
-I'm a developer building practical AI tools, mining software, and web applications.
+I'm a developer building AI tools and web applications.
 
 ## 🔭 Current Focus
 - Agentic platforms and AI agent tools
