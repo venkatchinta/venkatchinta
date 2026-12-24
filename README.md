@@ -4,12 +4,16 @@ I'm a developer building AI tools and web applications.
 
 ## 🔭 Current Focus
 - Agentic platforms and AI agent tools
+- Physical AI and robotics applications
+- AI security, including threat modeling and safe agent deployment
 - LLM applications and workflow automation
 - Building practical developer tools and dashboards
 
 ## 🌱 Interests
 - GPU mining and hardware tuning
 - NiceHash QuickMiner setup and performance optimization
+- Physical AI and intelligent physical systems
+- AI security and responsible AI development
 - Applying AI and data science to industrial and mining workflows
 - Mining technology and automation
 
@@ -20,7 +24,7 @@ I'm a developer building AI tools and web applications.
 - [Personal Website](https://venkatchinta.github.io/) - Projects and live GitHub activity.
 
 ## 🤝 Collaboration
-Open to collaborating on useful AI, agentic, automation, and data projects.
+Open to collaborating on useful AI, agentic, physical AI, security, automation, and data projects.
 
 ## 📫 Connect
 - [LinkedIn](https://www.linkedin.com/in/venkatchinta)
