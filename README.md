@@ -1,30 +1,28 @@
 # Hi, I'm Venkat Chinta
 
-I'm a developer building AI tools and web applications.
+I work across agentic platforms, model training, and simulated robotics.
 
 ## 🔭 Current Focus
-- Agentic platforms and AI agent tools
-- Physical AI and robotics applications
-- AI security, including threat modeling and safe agent deployment
-- LLM applications and workflow automation
-- Building practical developer tools and dashboards
+- Agentic platforms and developer tools, including contributions to Keel Agents
+- Model training: LoRA fine-tuning and evaluation for Sanskrit-to-English translation
+- Physical AI: reinforcement-learning experiments for simulated two-legged robot locomotion
+
+## 🚀 Selected Work
+- **Sanskrit–English model fine-tuning** — Fine-tuned NLLB-200 with LoRA and evaluated translation quality.
+- **Simulated robot locomotion** — Ran and evaluated walking-policy training for a small two-legged robot, including reward experiments and robustness checks.
+- [Tax Hub](https://github.com/venkatchinta/tax-hub) — A local-first desktop app for collecting, reading, and verifying US tax documents.
+- [AI Medical Assistant](https://github.com/venkatchinta/ai-med-assistant) — An AI-powered application for family health management.
+
+## 🤝 Open-source Contributions
+Contributed to [Keel Agents](https://github.com/keel-agents/keel-agents.github.io), including documentation for [MCP connectors](https://github.com/keel-agents/keel-agents.github.io/pull/13) and [model setup](https://github.com/keel-agents/keel-agents.github.io/pull/32), plus a [help-chat integration](https://github.com/keel-agents/keel-agents.github.io/pull/25).
 
 ## 🌱 Interests
-- GPU mining and hardware tuning
-- NiceHash QuickMiner setup and performance optimization
-- Physical AI and intelligent physical systems
 - AI security and responsible AI development
-- Applying AI and data science to industrial and mining workflows
-- Mining technology and automation
+- GPU mining and hardware tuning, including NiceHash QuickMiner
+- Applying AI and automation to industrial and mining workflows
 
-## 🚀 Featured Projects
-- [User Intake Kit](https://github.com/venkatchinta/user-intake-kit) - A chat interface that answers from product documentation and turns bug reports into GitHub issues.
-- [Work Hub](https://github.com/venkatchinta/work-hub) - A personal dashboard for tracking projects and active work.
-- [Tax Hub](https://github.com/venkatchinta/tax-hub) - Tax-related tools built with Python.
-- [Personal Website](https://venkatchinta.github.io/) - Projects and live GitHub activity.
-
-## 🤝 Collaboration
-Open to collaborating on useful AI, agentic, physical AI, security, automation, and data projects.
+## 🌐 Project Activity
+[View my public GitHub activity dashboard](https://venkatchinta.github.io/)
 
 ## 📫 Connect
 - [LinkedIn](https://www.linkedin.com/in/venkatchinta)
