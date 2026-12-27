@@ -8,8 +8,10 @@ I work across agentic platforms, model training, and simulated robotics.
 - Physical AI: reinforcement-learning experiments for simulated two-legged robot locomotion
 
 ## 🚀 Selected Work
-- **Sanskrit–English model fine-tuning** — Fine-tuned NLLB-200 with LoRA and evaluated translation quality.
-- **Simulated robot locomotion** — Ran and evaluated walking-policy training for a small two-legged robot, including reward experiments and robustness checks.
+*The model-training and robotics experiments below are in private repositories; these summaries describe my own experiments and results.*
+
+- **Sanskrit–English model fine-tuning** — LoRA fine-tuned NLLB-200-distilled-600M for 3 epochs (14,091 steps). The first-stage baseline scored BLEU 7.36 and chrF++ 30.17 on 1,000 held-out verses.
+- **Simulated robot locomotion** — Trained a MicroDuck walking policy in simulation for 5,000 iterations across 4,096 environments. The policy walked for 66 simulated seconds without falling on flat ground; further experiments explored speed tracking and robustness.
 - [Tax Hub](https://github.com/venkatchinta/tax-hub) — A local-first desktop app for collecting, reading, and verifying US tax documents.
 - [AI Medical Assistant](https://github.com/venkatchinta/ai-med-assistant) — An AI-powered application for family health management.
 
